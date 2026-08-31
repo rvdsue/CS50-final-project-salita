@@ -21,4 +21,4 @@ The backend of this project is built by Python and Flask. Flask handles the rout
 
 
 
-Overall, Tara Tagalog is meant to be a simple but polished introduction to the language. It combines a clean technical structure with a playful visual style so that learning basic Tagalog feels approachable and enjoyable.
+
