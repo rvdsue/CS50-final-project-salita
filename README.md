@@ -27,14 +27,16 @@ I decided to keep the vocabulary data in JavaScript rather than a database becau
 
 **speech.js**: Contains the Web Speech API which uses a Tagalog voice so that the words are correctly pronounced in the accent.
 
+**static/style.css**: Contains the fonts, colors and flashcard designs of the page.
+
 **README.md**: Contains the description, steps taken during the making of the project and how it works.
 
 
 ### Design Decisions
-I decided to make it usable on guest mode, to reduce the delay of the learners with login methods. I limited the number of words per topic to make it easy for the reader to grasp the 
+I decided to make it usable on guest mode, to reduce the delay of the learners with login methods. I limited the number of words per topic to make it easy for the reader to grasp the ones present. I limited the JavaScript features used to make coding easy and understandable.
 
 ### Use of Artificial Intelligence
-
+I used Grok AI mostly to help me debug Flask and static issues that came my way. I also used it to download a python3 environment on my vs code to give me access to Flask. I used Google AI to help me figure out a way of making the words in Tagalog get pronounced in that accent.
 
 
 
