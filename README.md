@@ -13,7 +13,8 @@ I decided to keep the vocabulary data in JavaScript rather than a database becau
 
 
 ### File Structure and Purpose
-
+**template/app.py**: This is the main Flask application. All routes for the home page and the other 4 files are defined. Each route renders the corresponding HTML template. 
+**template/home.html**: 
 
 
 ### Design Decisions
