@@ -14,7 +14,12 @@ I decided to keep the vocabulary data in JavaScript rather than a database becau
 
 ### File Structure and Purpose
 **template/app.py**: This is the main Flask application. All routes for the home page and the other 4 files are defined. Each route renders the corresponding HTML template. 
-**template/home.html**: 
+**template/home.html**: This is the homepage of the application. There's a project title which is defined alongside navigation buttons leading to different topics.
+**template/greetings.html**: It shows the greetings in Tagalog, the translation for those greetings in English and even their use in a sentence for the learner to understand. For example, kumusta, which means hello. It displays them in flashcard style.
+**template/food.html**: It teaches common phrases used during mealtime and ordering meals and how to use them. For example, pagkain which means food.
+**template/polite.html**: It teaches about the common polite phrases used in Tagalog especially the use of "po".
+**template/people.html**: It teaches about different people like relatives and how to describe those people with adjectives. 
+**speech.js**: It contains the Tagalog 
 
 
 ### Design Decisions
